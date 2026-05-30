@@ -31,7 +31,7 @@
 
 #Check if the required number of arguments are passed
 
-if [$# -ne 2]; then 
+if [ $# -ne 2 ]; then 
     echo "Usage: ./aws-resources-list.sh <aws-region> <aws-service>"
     echo "Example: ./aws-resources-list.sh us-east-1 ec2"
     exit 1
